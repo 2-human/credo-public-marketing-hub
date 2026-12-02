@@ -26,7 +26,7 @@
     var body = function (tk) { return Object.keys(tk || {}).filter(function (k) { return /^[a-z0-9][a-zA-Z0-9-]*$/.test(k); }).map(function (k) { return name(k) + ':' + String(tk[k]).replace(/[;{}]/g, ''); }).join(';'); };
     var css = ':root{' + body(cfg.tokens) + '}', dark = body(cfg.tokensDark);
     if (dark) { css += '@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){' + dark + '}}:root[data-theme="dark"]{' + dark + '}'; }
-    var st = document.createElement('style'); st.textContent = css; document.head.insertBefore(st, document.head.querySelector('link[href^="skin.css?v=f08e63ec05"]'));
+    var st = document.createElement('style'); st.textContent = css; document.head.insertBefore(st, document.head.querySelector('link[href^="skin.css?v=cd4d49f73f"]'));
     var root = document.documentElement, saved = null;
     try { saved = localStorage.getItem(((cfg.storage && cfg.storage.prefix) || cfg.id || 'hub') + ':theme'); } catch (e) {}
     if (saved === 'light' || saved === 'dark') { root.setAttribute('data-theme', saved); }
