@@ -178,5 +178,59 @@
   "phone": "assets/site-menu/credit-card-debt-negotiation-phone.jpg",
   "phoneMenu": "assets/site-menu/credit-card-debt-negotiation-phone-menu.jpg",
   "at": "2026-12-15 12:42 UTC"
+ },
+ "/payday-loan-lawsuit-respond": {
+  "path": "/payday-loan-lawsuit-respond",
+  "desktop": "assets/site-menu/payday-loan-lawsuit-respond-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/payday-loan-lawsuit-respond-desktop-menu.jpg",
+  "phone": "assets/site-menu/payday-loan-lawsuit-respond-phone.jpg",
+  "phoneMenu": "assets/site-menu/payday-loan-lawsuit-respond-phone-menu.jpg",
+  "at": "2026-12-15 13:56 UTC"
+ },
+ "/medical-debt-attorney": {
+  "path": "/medical-debt-attorney",
+  "desktop": "assets/site-menu/medical-debt-attorney-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/medical-debt-attorney-desktop-menu.jpg",
+  "phone": "assets/site-menu/medical-debt-attorney-phone.jpg",
+  "phoneMenu": "assets/site-menu/medical-debt-attorney-phone-menu.jpg",
+  "at": "2026-12-15 13:56 UTC"
+ },
+ "/new-york": {
+  "path": "/new-york",
+  "desktop": "assets/site-menu/new-york-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/new-york-desktop-menu.jpg",
+  "phone": "assets/site-menu/new-york-phone.jpg",
+  "phoneMenu": "assets/site-menu/new-york-phone-menu.jpg",
+  "at": "2026-12-15 13:56 UTC"
+ },
+ "/remove-property-lien": {
+  "path": "/remove-property-lien",
+  "desktop": "assets/site-menu/remove-property-lien-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/remove-property-lien-desktop-menu.jpg",
+  "phone": "assets/site-menu/remove-property-lien-phone.jpg",
+  "phoneMenu": "assets/site-menu/remove-property-lien-phone-menu.jpg",
+  "at": "2026-12-15 13:56 UTC"
+ },
+ "/letter": {
+  "path": "/letter",
+  "desktop": "assets/site-menu/letter-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/letter-desktop-menu.jpg",
+  "phone": "assets/site-menu/letter-phone.jpg",
+  "phoneMenu": "assets/site-menu/letter-phone-menu.jpg",
+  "at": "2026-12-15 13:56 UTC"
+ },
+ "/credit-cards": {
+  "path": "/credit-cards",
+  "desktop": "assets/site-menu/credit-cards-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/credit-cards-desktop-menu.jpg",
+  "phone": "assets/site-menu/credit-cards-phone.jpg",
+  "phoneMenu": "assets/site-menu/credit-cards-phone-menu.jpg",
+  "at": "2026-12-15 13:56 UTC"
  }
 }
