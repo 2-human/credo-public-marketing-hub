@@ -1,0 +1,182 @@
+{
+ "/debt-lawsuit-proof": {
+  "path": "/debt-lawsuit-proof",
+  "desktop": "assets/site-menu/debt-lawsuit-proof-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/debt-lawsuit-proof-desktop-menu.jpg",
+  "phone": "assets/site-menu/debt-lawsuit-proof-phone.jpg",
+  "phoneMenu": "assets/site-menu/debt-lawsuit-proof-phone-menu.jpg",
+  "at": "2026-12-15 11:47 UTC"
+ },
+ "/respond": {
+  "path": "/respond",
+  "desktop": "assets/site-menu/respond-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/respond-desktop-menu.jpg",
+  "phone": "assets/site-menu/respond-phone.jpg",
+  "phoneMenu": "assets/site-menu/respond-phone-menu.jpg",
+  "at": "2026-12-15 11:46 UTC"
+ },
+ "/fight-back": {
+  "path": "/fight-back",
+  "desktop": "assets/site-menu/fight-back-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/fight-back-desktop-menu.jpg",
+  "phone": "assets/site-menu/fight-back-phone.jpg",
+  "phoneMenu": "assets/site-menu/fight-back-phone-menu.jpg",
+  "at": "2026-12-15 11:46 UTC"
+ },
+ "/demand-proof": {
+  "path": "/demand-proof",
+  "desktop": "assets/site-menu/demand-proof-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/demand-proof-desktop-menu.jpg",
+  "phone": "assets/site-menu/demand-proof-phone.jpg",
+  "phoneMenu": "assets/site-menu/demand-proof-phone-menu.jpg",
+  "at": "2026-12-15 11:46 UTC"
+ },
+ "/rights": {
+  "path": "/rights",
+  "desktop": "assets/site-menu/rights-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/rights-desktop-menu.jpg",
+  "phone": "assets/site-menu/rights-phone.jpg",
+  "phoneMenu": "assets/site-menu/rights-phone-menu.jpg",
+  "at": "2026-12-15 11:46 UTC"
+ },
+ "/stop": {
+  "path": "/stop",
+  "desktop": "assets/site-menu/stop-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/stop-desktop-menu.jpg",
+  "phone": "assets/site-menu/stop-phone.jpg",
+  "phoneMenu": "assets/site-menu/stop-phone-menu.jpg",
+  "at": "2026-12-15 11:46 UTC"
+ },
+ "/make-them-pay": {
+  "path": "/make-them-pay",
+  "desktop": "assets/site-menu/make-them-pay-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/make-them-pay-desktop-menu.jpg",
+  "phone": "assets/site-menu/make-them-pay-phone.jpg",
+  "phoneMenu": "assets/site-menu/make-them-pay-phone-menu.jpg",
+  "at": "2026-12-15 11:46 UTC"
+ },
+ "/reduce": {
+  "path": "/reduce",
+  "desktop": "assets/site-menu/reduce-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/reduce-desktop-menu.jpg",
+  "phone": "assets/site-menu/reduce-phone.jpg",
+  "phoneMenu": "assets/site-menu/reduce-phone-menu.jpg",
+  "at": "2026-12-15 11:46 UTC"
+ },
+ "/debt-harassment-defense-services": {
+  "path": "/debt-harassment-defense-services",
+  "desktop": "assets/site-menu/debt-harassment-defense-services-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/debt-harassment-defense-services-desktop-menu.jpg",
+  "phone": "assets/site-menu/debt-harassment-defense-services-phone.jpg",
+  "phoneMenu": "assets/site-menu/debt-harassment-defense-services-phone-menu.jpg",
+  "at": "2026-12-15 11:46 UTC"
+ },
+ "/debt-lawsuit-defense-services": {
+  "path": "/debt-lawsuit-defense-services",
+  "desktop": "assets/site-menu/debt-lawsuit-defense-services-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/debt-lawsuit-defense-services-desktop-menu.jpg",
+  "phone": "assets/site-menu/debt-lawsuit-defense-services-phone.jpg",
+  "phoneMenu": "assets/site-menu/debt-lawsuit-defense-services-phone-menu.jpg",
+  "at": "2026-12-15 11:46 UTC"
+ },
+ "/debt-credit-card-defense-services": {
+  "path": "/debt-credit-card-defense-services",
+  "desktop": "assets/site-menu/debt-credit-card-defense-services-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/debt-credit-card-defense-services-desktop-menu.jpg",
+  "phone": "assets/site-menu/debt-credit-card-defense-services-phone.jpg",
+  "phoneMenu": "assets/site-menu/debt-credit-card-defense-services-phone-menu.jpg",
+  "at": "2026-12-15 11:47 UTC"
+ },
+ "/debt-payday-loan-defense-services": {
+  "path": "/debt-payday-loan-defense-services",
+  "desktop": "assets/site-menu/debt-payday-loan-defense-services-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/debt-payday-loan-defense-services-desktop-menu.jpg",
+  "phone": "assets/site-menu/debt-payday-loan-defense-services-phone.jpg",
+  "phoneMenu": "assets/site-menu/debt-payday-loan-defense-services-phone-menu.jpg",
+  "at": "2026-12-15 11:47 UTC"
+ },
+ "/debt-medical-defense-services": {
+  "path": "/debt-medical-defense-services",
+  "desktop": "assets/site-menu/debt-medical-defense-services-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/debt-medical-defense-services-desktop-menu.jpg",
+  "phone": "assets/site-menu/debt-medical-defense-services-phone.jpg",
+  "phoneMenu": "assets/site-menu/debt-medical-defense-services-phone-menu.jpg",
+  "at": "2026-12-15 11:47 UTC"
+ },
+ "/debt-garnishment-defense-services": {
+  "path": "/debt-garnishment-defense-services",
+  "desktop": "assets/site-menu/debt-garnishment-defense-services-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/debt-garnishment-defense-services-desktop-menu.jpg",
+  "phone": "assets/site-menu/debt-garnishment-defense-services-phone.jpg",
+  "phoneMenu": "assets/site-menu/debt-garnishment-defense-services-phone-menu.jpg",
+  "at": "2026-12-15 11:47 UTC"
+ },
+ "/debt-lawsuit-respond-answer-summons": {
+  "path": "/debt-lawsuit-respond-answer-summons",
+  "desktop": "assets/site-menu/debt-lawsuit-respond-answer-summons-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/debt-lawsuit-respond-answer-summons-desktop-menu.jpg",
+  "phone": "assets/site-menu/debt-lawsuit-respond-answer-summons-phone.jpg",
+  "phoneMenu": "assets/site-menu/debt-lawsuit-respond-answer-summons-phone-menu.jpg",
+  "at": "2026-12-15 11:47 UTC"
+ },
+ "/collection-defense": {
+  "path": "/collection-defense",
+  "desktop": "assets/site-menu/collection-defense-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/collection-defense-desktop-menu.jpg",
+  "phone": "assets/site-menu/collection-defense-phone.jpg",
+  "phoneMenu": "assets/site-menu/collection-defense-phone-menu.jpg",
+  "at": "2026-12-15 11:47 UTC"
+ },
+ "/debt-lawsuit-options": {
+  "path": "/debt-lawsuit-options",
+  "desktop": "assets/site-menu/debt-lawsuit-options-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/debt-lawsuit-options-desktop-menu.jpg",
+  "phone": "assets/site-menu/debt-lawsuit-options-phone.jpg",
+  "phoneMenu": "assets/site-menu/debt-lawsuit-options-phone-menu.jpg",
+  "at": "2026-12-15 11:47 UTC"
+ },
+ "/credit-card-debt-stop-calls": {
+  "path": "/credit-card-debt-stop-calls",
+  "desktop": "assets/site-menu/credit-card-debt-stop-calls-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/credit-card-debt-stop-calls-desktop-menu.jpg",
+  "phone": "assets/site-menu/credit-card-debt-stop-calls-phone.jpg",
+  "phoneMenu": "assets/site-menu/credit-card-debt-stop-calls-phone-menu.jpg",
+  "at": "2026-12-15 11:47 UTC"
+ },
+ "/credit-card-debt-violations": {
+  "path": "/credit-card-debt-violations",
+  "desktop": "assets/site-menu/credit-card-debt-violations-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/credit-card-debt-violations-desktop-menu.jpg",
+  "phone": "assets/site-menu/credit-card-debt-violations-phone.jpg",
+  "phoneMenu": "assets/site-menu/credit-card-debt-violations-phone-menu.jpg",
+  "at": "2026-12-15 11:47 UTC"
+ },
+ "/credit-card-debt-negotiation": {
+  "path": "/credit-card-debt-negotiation",
+  "desktop": "assets/site-menu/credit-card-debt-negotiation-desktop.jpg",
+  "status": 200,
+  "desktopMenu": "assets/site-menu/credit-card-debt-negotiation-desktop-menu.jpg",
+  "phone": "assets/site-menu/credit-card-debt-negotiation-phone.jpg",
+  "phoneMenu": "assets/site-menu/credit-card-debt-negotiation-phone-menu.jpg",
+  "at": "2026-12-15 11:48 UTC"
+ }
+}
