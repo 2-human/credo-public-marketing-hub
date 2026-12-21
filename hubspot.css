@@ -1,0 +1,32 @@
+/* Platforms › HubSpot (test) (views/hubspot.js, 21 Dec 2026): stage lists and the "Every status, in order" tour. Hub tokens only. */
+.hs .hs-pipes { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr)); gap:12px; margin:8px 0 16px; }
+.hs .hs-dflt { opacity:.65; }
+.hs-steps { list-style:none; margin:10px 0 0; padding:0; display:flex; flex-direction:column; gap:3px; }
+.hs-steps li { display:flex; justify-content:space-between; gap:10px; padding:5px 8px; border-radius:4px; background:var(--mh-well); font-size:13px; }
+.hs-steps li.out { color:var(--hub-warn); }
+.hs-steps li b { font-variant-numeric:tabular-nums; }
+.hs-tour { margin:12px 0 20px; }
+.hs-bar { display:flex; flex-direction:column; gap:12px; }
+.hs-band { display:flex; flex-direction:column; gap:4px; }
+.hs-bandlabel { font-size:12px; white-space:nowrap; } .hs-bandlabel span { color:var(--hub-mute); }
+.hs-segs { display:flex; gap:3px; overflow-x:auto; padding-bottom:2px; }
+.hs-seg { flex:1 1 0; min-width:72px; display:flex; flex-direction:column; align-items:flex-start; gap:2px; padding:7px 8px; border:1px solid var(--hub-line); border-radius:5px; background:var(--hub-card); color:var(--hub-ink); font:inherit; font-size:12px; text-align:left; cursor:pointer; }
+.hs-seg i { font-style:normal; color:var(--hub-mute); font-size:11px; }
+.hs-seg span { font-weight:600; line-height:1.2; }
+.hs-seg em { font-style:normal; font-size:15px; font-weight:650; font-variant-numeric:tabular-nums; }
+.hs-seg.out { border-style:dashed; color:var(--hub-warn); }
+.hs-seg.won { border-color:var(--hub-ok); }
+.hs-seg:hover { background:var(--mh-hover); }
+.hs-seg.on { background:var(--hub-accent); border-color:var(--hub-accent); color:var(--hub-on-accent,#fff); } .hs-seg.on i { color:inherit; opacity:.8; }
+.hs-panel { max-width:760px; margin-top:10px; } .hs-panel h2 { margin:2px 0 8px; }
+.hs-facts { display:grid; grid-template-columns:minmax(120px,auto) 1fr; gap:6px 14px; margin:0; font-size:14px; }
+.hs-facts dt { color:var(--hub-mute); } .hs-facts dd { margin:0; }
+.hs-nav { display:flex; justify-content:space-between; margin-top:14px; }
+.hs-det { margin:0 0 8px; } .hs-det summary { cursor:pointer; }
+.hs-props { columns:2 260px; margin:10px 0 0; padding:0; list-style:none; font-size:13px; }
+.hs-props li { break-inside:avoid; padding:3px 0; border-bottom:1px dotted var(--hub-line); }
+@media (max-width:600px) { .hs-facts { grid-template-columns:1fr; } .hs-facts dt { margin-top:6px; } }
+.hs-filter { display:flex; gap:6px; margin:8px 0; } .hs-filter .btn.on { background:var(--hub-accent); color:var(--hub-on-accent,#fff); border-color:var(--hub-accent); }
+.hs-debt { margin:0 0 10px; max-width:900px; } .hs-debt h3 { display:flex; gap:8px; align-items:center; } .hs-debt .sub { margin-top:8px; }
+.hs .card h3 .chip { font-weight:500; }
+.hs .hs-pipes.hs-wide { grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr)); }
