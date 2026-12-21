@@ -44,7 +44,7 @@
 .hs-cols { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1fr); gap:14px; align-items:start; margin-top:10px; }
 .hs-cols > section > h3 { margin:0 0 8px; font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--hub-mute); }
 .hs-lc { margin:0 0 10px; } .hs-lc h4 { margin:0 0 2px; font-size:14px; } .hs-lc .sub { margin:2px 0; font-size:12px; }
-.hs-lmeta { margin:4px 0; display:flex; flex-wrap:wrap; gap:4px; }
+.hs-lmeta { margin:4px 0; display:flex; flex-wrap:wrap; gap:4px; } .hs-lmeta .chip { white-space:normal; max-width:100%; text-align:left; line-height:1.35; }
 .hs-lf { margin:6px 0 4px; padding-left:20px; font-size:13px; } .hs-lf li { padding:1px 0; } .hs-lf code { font-size:11px; color:var(--hub-mute); overflow-wrap:anywhere; } .hs-lc { min-width:0; overflow-wrap:anywhere; }
 .hs-lf .chip { font-size:10px; padding:0 5px; }
 .hs-why { margin:6px 0 0; font-size:12px; padding:5px 8px; border-left:3px solid var(--hub-accent); background:var(--mh-well); }
