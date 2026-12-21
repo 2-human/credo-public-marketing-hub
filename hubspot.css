@@ -40,3 +40,15 @@
 .hs-checks li.ok b { color:var(--hub-ok); } .hs-checks li.bad b { color:var(--hub-bad); } .hs-checks li.unk b { color:var(--hub-mute); }
 .hs-flag { padding:8px 12px; border-radius:5px; background:var(--hub-warn-bg); color:var(--hub-warn); max-width:900px; }
 .hs-fold { margin-top:16px; }
+/* Record pages (plan) */
+.hs-cols { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1fr); gap:14px; align-items:start; margin-top:10px; }
+.hs-cols > section > h3 { margin:0 0 8px; font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--hub-mute); }
+.hs-lc { margin:0 0 10px; } .hs-lc h4 { margin:0 0 2px; font-size:14px; } .hs-lc .sub { margin:2px 0; font-size:12px; }
+.hs-lmeta { margin:4px 0; display:flex; flex-wrap:wrap; gap:4px; }
+.hs-lf { margin:6px 0 4px; padding-left:20px; font-size:13px; } .hs-lf li { padding:1px 0; } .hs-lf code { font-size:11px; color:var(--hub-mute); overflow-wrap:anywhere; } .hs-lc { min-width:0; overflow-wrap:anywhere; }
+.hs-lf .chip { font-size:10px; padding:0 5px; }
+.hs-why { margin:6px 0 0; font-size:12px; padding:5px 8px; border-left:3px solid var(--hub-accent); background:var(--mh-well); }
+.hs-tabs { display:flex; flex-wrap:wrap; gap:4px; margin:0 0 8px; } .hs-tabs .btn.on { background:var(--hub-accent); color:var(--hub-on-accent,#fff); border-color:var(--hub-accent); }
+.hs-vsw { flex-wrap:wrap; align-items:center; } .hs-vsw .sub { margin-right:4px; }
+.hs-lay code { font-size:11px; }
+@media (max-width:900px) { .hs-cols { grid-template-columns:1fr; } }
