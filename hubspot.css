@@ -30,3 +30,13 @@
 .hs-debt { margin:0 0 10px; max-width:900px; } .hs-debt h3 { display:flex; gap:8px; align-items:center; } .hs-debt .sub { margin-top:8px; }
 .hs .card h3 .chip { font-weight:500; }
 .hs .hs-pipes.hs-wide { grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr)); }
+.hs-tpl { margin:4px 0 0; } .hs-tpl .chip { font-weight:600; }
+.hs-path { margin:6px 0 12px; } .hs-path ol { list-style:none; display:flex; flex-wrap:wrap; gap:3px; margin:4px 0 0; padding:0; }
+.hs-path li { padding:4px 9px; font-size:12px; border-radius:4px; background:var(--mh-well); color:var(--hub-mute); }
+.hs-path li.done { color:var(--hub-ink); } .hs-path li.on { background:var(--hub-accent); color:var(--hub-on-accent,#fff); font-weight:600; } .hs-path li.out { border:1px dashed var(--hub-line); }
+.hs-next { margin:0 0 12px; max-width:900px; }
+.hs-checks { list-style:none; margin:6px 0 12px; padding:0; display:flex; flex-direction:column; gap:4px; max-width:620px; }
+.hs-checks li { padding:6px 10px; border-radius:4px; background:var(--mh-well); } .hs-checks li b { display:inline-block; width:18px; }
+.hs-checks li.ok b { color:var(--hub-ok); } .hs-checks li.bad b { color:var(--hub-bad); } .hs-checks li.unk b { color:var(--hub-mute); }
+.hs-flag { padding:8px 12px; border-radius:5px; background:var(--hub-warn-bg); color:var(--hub-warn); max-width:900px; }
+.hs-fold { margin-top:16px; }
