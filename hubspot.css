@@ -52,3 +52,4 @@
 .hs-vsw { flex-wrap:wrap; align-items:center; } .hs-vsw .sub { margin-right:4px; }
 .hs-lay code { font-size:11px; }
 @media (max-width:900px) { .hs-cols { grid-template-columns:1fr; } }
+.hs-sw { display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:8px; vertical-align:-1px; border:1px solid var(--mh-line, rgba(0,0,0,.15)); }
